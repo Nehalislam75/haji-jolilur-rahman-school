@@ -1,23 +1,10 @@
-
-# Firebase Admin Credentials
-**/serviceAccountKey.json
-
-# School Migration Folder
-school-migration/
-
-# Student Backups
-**/school_students_backup*.json
-**/student-cleanup-plan.json
-
-# Environment Files
-.env
-.env.*
-!.env.example
-
-# Dependencies
 node_modules/
-
-# Mac Files
+school-migration/
+school-website/
+**/serviceAccountKey.json
+**/*backup*.json
+**/.env
+**/.env.*
 .DS_Store
-# Separate Vite Project
-/school-website/
+# Firebase Admin SDK Private Keys
+*-firebase-adminsdk-*.json
