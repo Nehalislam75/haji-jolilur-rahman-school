@@ -85,7 +85,7 @@ body{background:var(--paper)}
 <!-- Step 10.17: unified Lora typography -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400..700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
 <style id="step91-typography">
 html[lang="en"] .brand strong,
 html[lang="en"] h1,
@@ -176,9 +176,23 @@ html[data-theme="dark"] #resultPrintArea .close{background:#edf4f2;color:#203c32
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400..900&display=swap" rel="stylesheet">
 <style id="hjr-global-typography">
-:root{--hjr-global-font:"Lora","Noto Serif Bengali","Hind Siliguri",Georgia,"Times New Roman",serif;}
-html,body{font-family:var(--hjr-global-font);}
-button,input,select,textarea,option,optgroup,pre,code,kbd,samp{font-family:inherit;}
+/* Step 10.19 — one typography system for all current and future workspaces.
+   Lora covers Latin text; Noto Serif Bengali covers Bengali glyphs.
+   Generic serif is an emergency fallback when web fonts are unavailable. */
+:root{--hjr-global-font:"Lora","Noto Serif Bengali",serif;}
+html,body,body *,body *::before,body *::after,
+input,select,textarea,button,option,optgroup{
+  font-family:var(--hjr-global-font)!important;
+}
+::placeholder{font-family:var(--hjr-global-font)!important;}
+::file-selector-button{font-family:var(--hjr-global-font)!important;}
+/* Explicitly cover native form subparts without invalidating other selectors. */
+input::-webkit-file-upload-button{font-family:var(--hjr-global-font)!important;}
+input::-webkit-datetime-edit{font-family:var(--hjr-global-font)!important;}
+input::-webkit-datetime-edit-fields-wrapper{font-family:var(--hjr-global-font)!important;}
+@media print{
+  html,body,body *,body *::before,body *::after{font-family:var(--hjr-global-font)!important;}
+}
 </style>
 </head>
 <body>
