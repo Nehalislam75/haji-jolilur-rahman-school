@@ -549,6 +549,107 @@ html[data-theme=dark] .hjr-service:nth-child(2) .hjr-service-icon{background:#ff
 @media(prefers-reduced-motion:reduce){body>main *,body>header.nav *,#hzSearch *{animation:none!important;transition:none!important}}
 }
 </style>
+<style id="hjr-prism-global">
+/* Step 10.26 · PRISM Emerald — original emerald, champagne and ivory palette. Layout and print templates unchanged. */
+@media screen {
+:root{--paper:#f6f5ef;--white:#fff;--ink:#203c32;--muted:#52685d;--deep:#124b3c;--teal:#08634d;--mint:#e9f2eb;--line:#dce5da;--gold:#e6cb90;--shadow:0 12px 38px #183d3010;--prism-primary:#17765e;--prism-secondary:#c5a366;--prism-cyan:#d9bd81;--prism-hero:linear-gradient(135deg,#0a2820 0%,#205644 56%,#326854 100%);--prism-soft:#f0f5ef;--prism-sidebar:#102f29;--prism-shadow:0 16px 45px #193d3012;--prism-radius:22px;--prism-on-hero:#f0f4ec;color-scheme:light}
+html[data-theme=dark]{--paper:#0a1210;--white:#15231d;--ink:#e8f0eb;--muted:#a9bdb0;--deep:#c0ddc9;--teal:#9bd5b5;--mint:#243d31;--line:#304239;--gold:#e6cb90;--dark-panel:#15231d;--dark-input:#101e17;--dark-raised:#25392f;--shadow:0 12px 36px #0004;--prism-primary:#19795e;--prism-secondary:#e6cb90;--prism-soft:#1b3027;--prism-sidebar:#0d1d17;--prism-shadow:0 16px 45px #0003;--prism-hero:linear-gradient(135deg,#0e3025,#1c4b3a 60%,#365746);color-scheme:dark}
+html:not([data-theme=dark]){--paper:#f6f5ef;--white:#fff;--line:#dce5da}
+body{background:var(--paper);color:var(--ink)}
+/* Public: editorial light hero + digital identity panel, compact service launchpad */
+body>.topbar,html[data-theme=dark] body>.topbar{background:#091c17;color:#e0eadf;padding:8px 0}
+body>header.nav,html[data-theme=dark] body>header.nav{width:100%;margin:0;border-radius:0;border:0;border-bottom:1px solid var(--line);background:var(--white);box-shadow:0 4px 20px #1b3d3008}
+body>header.nav .navin{max-width:1320px;width:92%;padding:14px 0 0}
+body>header.nav .brand strong{color:var(--ink);letter-spacing:-.025em}
+body>header.nav .brand small{color:var(--muted)}
+body>header.nav .brand img{border:1px solid var(--line);border-radius:14px}
+body>header.nav .links{margin-top:12px;padding:7px 0;border-top:1px solid var(--line);gap:5px}
+body>header.nav .links a{color:var(--ink);font-size:13px;border-radius:7px;padding:10px 6px}
+body>header.nav .links a[aria-current=location],html[data-theme=dark] body>header.nav .links a[aria-current=location],body>header.nav .links a:hover{background:var(--mint);color:var(--deep)}
+body>header.nav::after{left:0;width:calc(100% * var(--hz-progress,0));background:linear-gradient(90deg,#17765e,#e6cb90)}
+body>header.nav .navactions button{color:var(--ink);background:var(--white);border:1px solid var(--line);border-radius:12px}
+body>main{background:radial-gradient(ellipse at 92% 4%,#6aab8817,transparent 38rem),var(--paper)}
+body>main>.hero{width:min(1320px,92%);margin:32px auto 0;padding:0;border-radius:30px;background:var(--white);background-image:none;color:var(--ink);border:1px solid var(--line);box-shadow:var(--prism-shadow);overflow:hidden}
+body>main>.hero::before{display:none}
+body>main>.hero .hero-grid{width:100%;padding:0;grid-template-columns:minmax(0,1.28fr) minmax(0,1fr);gap:0;align-items:stretch}
+body>main>.hero .hjr-home-copy{padding:clamp(28px,4.4vw,68px);align-self:center;min-width:0}
+body>main>.hero .eyebrow{background:var(--mint);color:var(--deep);border:1px solid var(--line);padding:8px 11px;border-radius:8px;font-size:10px;letter-spacing:.06em}
+body>main>.hero .dot{background:#17765e;box-shadow:0 0 0 4px #6aab8820}
+body>main>.hero .hjr-home-welcome{color:var(--teal);font-size:11px;letter-spacing:.15em;margin-top:23px}
+body>main>.hero h1{color:var(--ink);text-shadow:none;font-size:clamp(34px,4.3vw,64px);line-height:1.15;letter-spacing:-.045em;margin:13px 0 21px}
+html[lang=bn] body>main>.hero h1{font-size:clamp(29px,3.8vw,52px);letter-spacing:0;line-height:1.45}
+body>main>.hero .hjr-home-copy p{color:var(--muted);font-size:clamp(14px,1.16vw,17px);line-height:1.8}
+body>main>.hero .hjr-home-cta .btn{border-radius:12px;padding:13px 19px;font-size:13px}
+body>main>.hero .hjr-home-cta .btn-gold{background:#e6cb90;color:#173e32;border:1px solid #d9bd81;box-shadow:0 7px 19px #17765e32}
+body>main>.hero .hjr-home-cta .btn-light{background:var(--white);color:var(--ink);border:1px solid var(--line)}
+body>main>.hero .hjr-home-location,body>main>.hero .hjr-home-location svg{color:var(--muted)}
+body>main>.hero .hjr-home-emblem{margin:12px 12px 12px 0;width:auto;max-width:none;padding:25px 28px 22px;border-radius:22px;border:0;color:white;background:radial-gradient(ellipse at 75% 2%,#e6cb9088,transparent 52%),radial-gradient(ellipse at 5% 100%,#80c9a555,transparent 48%),var(--prism-hero);box-shadow:none;backdrop-filter:none;display:flex;flex-direction:column;justify-content:center;min-height:355px;overflow:hidden}
+.hjr-emblem-top{color:#ece6d4;letter-spacing:.13em}.hjr-emblem-art{height:100%;inset:0;display:grid;place-items:center;opacity:.65;pointer-events:none;background:linear-gradient(#ffffff12 1px,transparent 1px),linear-gradient(90deg,#ffffff12 1px,transparent 1px);background-size:34px 34px;mask-image:radial-gradient(ellipse,black 15%,transparent 85%)}
+.hjr-emblem-art i{width:210px;height:210px;border-color:#e6cb9080;box-shadow:none}.hjr-emblem-art i:nth-child(2){width:265px;height:265px;border:1px dashed #e6cb9070;animation:hz-orbit 60s linear infinite}.hjr-emblem-art i:nth-child(3),.hjr-emblem-art i:nth-child(4){width:305px;height:105px;border-color:#e6cb9090}
+.hjr-emblem-art .hjr-emblem-star{color:#f5e4bf}.hjr-emblem-core{width:145px;height:145px;margin:27px auto 26px;background:#ffffff24;border:1px solid #ffffff60;box-shadow:0 0 0 15px #ffffff0e,0 0 60px #d9bd8155;position:relative;z-index:1}
+body>main>.hero .hjr-home-emblem .hero-logo{width:120px;height:120px;border:2px solid #e6cb90;background:white;box-shadow:0 10px 25px #0c332540}
+body>main>.hero .hjr-home-emblem h3{color:white;font-size:clamp(18px,2vw,27px);margin-top:5px}body>main>.hero .hjr-home-emblem p{color:#e2ebe1;font-size:13px}
+body>main>.hero .hero-facts{margin-top:17px;padding:13px;border-radius:15px;background:#0b241a30;border:1px solid #ffffff2d}body>main>.hero .hero-facts .fact b{color:#f2d79c}body>main>.hero .hero-facts .fact span{color:#e4ebde}
+/* Keep uploaded custom school banner functional, with readable overlay. */
+body>main>.hero.custom-dashboard-image{background-size:cover;background-position:center;color:white}body>main>.hero.custom-dashboard-image::before{display:block;background:linear-gradient(90deg,#0a2820ee,#0a282088);opacity:1;mask-image:none}body>main>.hero.custom-dashboard-image :is(h1,.hjr-home-copy p,.hjr-home-welcome,.hjr-home-location){color:white}body>main>.hero.custom-dashboard-image .hjr-home-location svg{color:white}
+.hjr-home-services{padding:38px 0 25px}.hjr-services-heading{margin-bottom:17px}.hjr-services-heading h2{font-size:clamp(25px,2.7vw,37px);letter-spacing:-.035em;color:var(--ink)}
+.hjr-services-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.hjr-services-grid .hjr-service,.hjr-services-grid .hjr-service:nth-child(-n+2){grid-column:auto;min-height:120px;padding:18px;flex-direction:row;align-items:center;justify-content:flex-start;gap:15px;border-radius:17px;background:var(--white);color:var(--ink);border:1px solid var(--line);box-shadow:0 4px 16px #1b3d3009}
+.hjr-services-grid .hjr-service:nth-child(-n+2)::before{display:none}
+.hjr-services-grid .hjr-service:nth-child(-n+2) .hjr-service-icon,.hjr-services-grid .hjr-service .hjr-service-icon{position:static;width:53px;height:53px;flex:none;border-radius:14px;background:var(--mint);color:var(--deep);border:0;display:grid;place-items:center}
+.hjr-services-grid .hjr-service:nth-child(2) .hjr-service-icon{background:#ece6d4;color:#765b23}.hjr-services-grid .hjr-service:nth-child(3) .hjr-service-icon{background:#e0f2e8;color:#17694e}.hjr-services-grid .hjr-service:nth-child(4) .hjr-service-icon{background:#f6eedb;color:#80632d}.hjr-services-grid .hjr-service:nth-child(5) .hjr-service-icon{background:#f2ead7;color:#80632d}.hjr-services-grid .hjr-service:nth-child(6) .hjr-service-icon{background:#e0f3eb;color:#17694e}
+.hjr-services-grid .hjr-service:nth-child(-n+2) .hjr-service-text,.hjr-services-grid .hjr-service .hjr-service-text{flex:1;max-width:none;min-width:0;padding-right:23px}
+.hjr-services-grid .hjr-service:nth-child(-n+2) .hjr-service-text strong,.hjr-services-grid .hjr-service .hjr-service-text strong{font-size:clamp(16px,1.4vw,20px);color:var(--ink)}
+.hjr-services-grid .hjr-service:nth-child(-n+2) .hjr-service-text small,.hjr-services-grid .hjr-service .hjr-service-text small{color:var(--muted);font-size:12px}
+.hjr-services-grid .hjr-service .hjr-service-arrow{right:14px;top:14px;border-color:var(--line);color:var(--teal);opacity:1;width:25px;height:25px}
+.hjr-services-grid .hjr-service:hover,.hjr-services-grid .hjr-service:focus-visible{border-color:var(--prism-primary);transform:translateY(-3px);box-shadow:var(--prism-shadow)}
+.hz-search-trigger{border-radius:12px;background:var(--white);color:var(--ink)}
+body>main>.section :is(.card,.info-panel,.notice,.notice-image,.contact-card,.classitem,.gallery-card){background:var(--white);color:var(--ink);border-color:var(--line);border-radius:20px;box-shadow:var(--prism-shadow)}
+body>main>#notice .notice{border-left:3px solid var(--prism-primary)}body>main>#results .info-panel,body>main>#student-list .info-panel{border-top:3px solid var(--prism-primary)}
+body>main>#admission .admission{background:var(--prism-hero);border-radius:24px}body>footer.footer,html[data-theme=dark] body>footer.footer{background:linear-gradient(135deg,#091c17,#205644);border-radius:24px 24px 0 0;color:#f0f5ed}
+body>#publicLoginActions{border:1px solid var(--line);border-radius:16px;box-shadow:var(--prism-shadow)}body>#publicLoginActions .btn{border-radius:11px;background:#17765e;color:white;border-color:transparent}body>#publicLoginActions .btn:last-child{background:#143c2e;color:#fff}
+/* Override older per-card dark accent rules, including legacy inline colors on the login dock. */
+html[data-theme=dark] .hjr-services-grid .hjr-service,html[data-theme=dark] .hjr-services-grid .hjr-service:nth-child(-n+2){background:var(--white);border-color:var(--line);color:var(--ink)}
+html[data-theme=dark] .hjr-services-grid .hjr-service .hjr-service-text small,html[data-theme=dark] .hjr-services-grid .hjr-service:nth-child(-n+2) .hjr-service-text small{color:var(--muted)}
+html[data-theme=dark] .hjr-services-grid .hjr-service .hjr-service-icon,html[data-theme=dark] .hjr-services-grid .hjr-service:nth-child(-n+2) .hjr-service-icon{background:#253c30;color:#a9d7b9}
+html[data-theme=dark] .hjr-services-grid .hjr-service:nth-child(3) .hjr-service-icon,html[data-theme=dark] .hjr-services-grid .hjr-service:nth-child(6) .hjr-service-icon{background:#1a3b2e;color:#9bd5b5}
+html[data-theme=dark] .hjr-services-grid .hjr-service:nth-child(4) .hjr-service-icon,html[data-theme=dark] .hjr-services-grid .hjr-service:nth-child(5) .hjr-service-icon{background:#453c27;color:#e6cb90}
+body>#publicLoginActions .btn{background:#17765e!important;color:white!important;border-color:transparent!important}body>#publicLoginActions .btn:last-child{background:#143c2e!important;color:white!important}
+body>main>.hero .hjr-emblem-art i:nth-child(3),body>main>.hero .hjr-emblem-art i:nth-child(4){display:none}
+.hjr-emblem-art i{top:50%;left:50%}
+/* Shared staff and module tokens */
+#portalShell,html[data-theme=dark] #portalShell{--cc-bg:var(--paper);--cc-panel:var(--white);--cc-line:var(--line);--cc-text:var(--ink);--cc-muted:var(--muted);--cc-accent:var(--teal);--cc-soft:var(--mint);--aurora-gold:#e6cb90;--aurora-shadow:var(--prism-shadow);background:var(--paper)}
+#portalShell #portalLogout{background:#e6cb90;color:#17372b;border-color:#e6cb90}#portalShell .portal-link svg{color:#b3d4be}#portalShell .portal-link.selected svg{color:#f2d79c}
+#portalShell .portal-top{background:#102f29;border-bottom:1px solid #304c3d;box-shadow:0 5px 20px #102f2920}
+#portalShell #portalSidebar{background:linear-gradient(155deg,#173e32,#0b2119);color:#e8f0eb;border-color:#304c3d;border-radius:19px;box-shadow:0 14px 30px #163b2c20}
+#portalShell .portal-link{color:#c7d9cd}#portalShell .portal-link.selected,#portalShell .portal-link:hover{color:#fff;background:#83ba9b40;border-color:#d9bd8160}#portalShell .portal-sidebar-label,#portalShell .cc-nav-heading{color:#b4c9bc}
+#portalShell .portal-work{background:radial-gradient(ellipse at 100% 5%,#83ba9b19,transparent 45%),var(--paper)}
+#portalShell .cc-hero{background:var(--prism-hero);border-color:#d9bd815a;border-radius:22px;box-shadow:0 14px 35px #17765e22}
+#portalShell .cc-hero :is(.kicker,.cc-eyebrow){color:#f2d79c}#portalShell .cc-metrics,#portalShell .nx-intel,#portalShell .cc-quick-section,#portalShell .cc-group{border-radius:19px}
+#portalShell .nx-kpi{background:var(--white);border-color:var(--line);border-radius:15px}#portalShell .nx-kpi.nx-finance{background:var(--prism-hero);border-color:#c5a366;color:white}#portalShell .nx-kpi.nx-finance :is(strong,svg,small){color:#f2d79c}
+#portalShell .cc-card,html[data-theme=dark] #portalShell .cc-card{background:var(--white)!important;color:var(--ink)!important;border-color:var(--line)!important;border-radius:15px;box-shadow:0 3px 12px #183d3008}
+#portalShell .cc-card:hover{border-color:var(--prism-primary)!important;box-shadow:var(--prism-shadow)}#portalShell .nx-pin[aria-pressed=true]{color:var(--teal);background:var(--mint)}
+#portalShell .nx-dialog::backdrop{background:#0b241ab0}body[data-portal=admin] #toast,body[data-portal=teacher] #toast{background:#173e32;color:#e6cb90;border-color:#d9bd8170}
+.fp-shell,html[data-theme=dark] .fp-shell{--fp-bg:var(--paper);--fp-paper:var(--white);--fp-ink:var(--ink);--fp-muted:var(--muted);--fp-line:var(--line);--fp-accent:var(--teal);--fp-gold:#e6cb90}
+.hjr-studio,html[data-theme=dark] .hjr-studio{--st-bg:var(--paper);--st-panel:var(--white);--st-ink:var(--ink);--st-muted:var(--muted);--st-line:var(--line);--st-accent:var(--teal);--st-gold:#e6cb90}
+:is(.fp-hero,.st-head,.dir-profile-top,.acct-hero,.portal-welcome){background:var(--prism-hero);border-color:#c5a3665c;color:white;border-radius:19px}
+:is(.fp-hero,.st-head,.dir-profile-top,.acct-hero,.portal-welcome) :is(.kicker,h2,h3){color:#f5f4e9}
+.fp-btn:not(.fp-danger):not(.fp-outline),.fp-active,.acct-tabs button.selected,.hjr-studio .st-primary,.hjr-studio #a10Save,.hjr-studio #b10Save,.hjr-studio .rBulkSave,.hjr-studio .r107-active{background:var(--prism-primary)!important;color:white!important;border-color:var(--prism-primary)!important}
+.fp-bars i{background:#17765e}.fp-bars i+i{background:#d9bd81}.st-track i{background:#17765e}
+:is(.dir-initial,.st-avatar),html[data-theme=dark] :is(.dir-initial,.st-avatar){background:var(--mint);color:var(--deep)}
+:is(.fp-panel,.acct-panel,.modalbox,.admin-content){border-color:var(--line);background:var(--white);color:var(--ink)}
+:is(.field input,.field textarea,.field select,.b10Table input:not([type=checkbox])){border-color:var(--line);background:var(--white);color:var(--ink);border-radius:10px}
+:is(.modalbox,.fp-dialog,.nx-dialog){border-radius:21px;box-shadow:var(--prism-shadow)}
+:where(button,a,input,select,textarea):focus-visible{outline:2px solid var(--prism-primary);outline-offset:3px}
+/* Keep paper previews and print-specific styles independent of screen palette. */
+#resultPrintArea{--paper:#faf8f1;--white:#fff;--ink:#203c32;--muted:#52685d;--deep:#073d32;--teal:#08634d;--mint:#e9f2eb;--line:#dce5da;color-scheme:light}
+#resultPrintArea .modalbox{background:white;color:#203c32}
+@media(max-width:1000px){body>main>.hero .hero-grid{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}body>main>.hero .hjr-home-copy{padding:30px}.hjr-services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){body>header.nav .navin{width:94%;padding:9px 0}body>header.nav .links.open,html[data-theme=dark] body>header.nav .links.open{background:var(--white);color:var(--ink)}body>header.nav .brand strong{font-size:12px}body>main>.hero{margin:15px auto 0;width:94%;border-radius:22px}body>main>.hero .hero-grid{grid-template-columns:1fr;width:100%}body>main>.hero .hjr-home-copy{padding:24px 19px}body>main>.hero h1,html[lang=bn] body>main>.hero h1{font-size:clamp(29px,7vw,42px)}body>main>.hero .hjr-home-emblem{margin:0 9px 9px;width:auto;min-height:0;border-radius:16px;padding:16px}.hjr-emblem-core{margin:14px auto;width:95px;height:95px}body>main>.hero .hjr-home-emblem .hero-logo{width:79px;height:79px}.hjr-emblem-art{height:100%}.hjr-emblem-art i{width:145px;height:145px}.hjr-emblem-art i:nth-child(2){width:175px;height:175px}.hjr-emblem-art i:nth-child(3),.hjr-emblem-art i:nth-child(4){width:200px;height:80px}body>main>.hero .hero-facts{margin-top:10px;padding:10px}.hjr-home-services{padding:25px 0}.hjr-services-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.hjr-services-grid .hjr-service,.hjr-services-grid .hjr-service:nth-child(-n+2){padding:13px;min-height:128px;flex-direction:column;align-items:flex-start;gap:9px}.hjr-services-grid .hjr-service .hjr-service-text{padding-right:0}.hjr-services-grid .hjr-service:nth-child(-n+2) .hjr-service-text{padding-right:0}.hjr-services-grid .hjr-service .hjr-service-icon,.hjr-services-grid .hjr-service:nth-child(-n+2) .hjr-service-icon{width:39px;height:39px}.hjr-services-grid .hjr-service:nth-child(-n+2) .hjr-service-icon svg{width:23px;height:23px}.hjr-services-grid .hjr-service .hjr-service-text strong{font-size:15px}.hjr-services-grid .hjr-service .hjr-service-text small{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.hjr-emblem-art i,.hjr-service,.cc-card{animation:none!important;transition:none!important}}
+}
+
+</style>
 </head>
 <body>
 <div class="topbar"><div class="wrap"><span data-bn="📍 লক্ষ্মীপুর ভাটাপাড়া, কামাল খাঁ রোড, রাজশাহী" data-en="📍 Laxmipur, Vatapara, Kamal Khan Road, Rajshahi">📍 লক্ষ্মীপুর ভাটাপাড়া, কামাল খাঁ রোড, রাজশাহী</span><span>☎ 01717-290090 &nbsp; | &nbsp; ✉ hajijolilurrahamanprimaryschool@gmail.com</span></div></div>
